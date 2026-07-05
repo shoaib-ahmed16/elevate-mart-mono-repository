@@ -1,0 +1,22 @@
+spring:
+  application.name: elevatemart-eureka-service
+  security:
+    user:
+      name: netflix
+      password: eureka
+server:
+  port: 8761
+
+eureka:
+  client:
+    register-with-eureka: false
+  fetch-registry: false
+
+logging:
+    level:
+      com:
+        netflix:
+          eureka: DEBUG
+          discovery: DEBUG
+
+#spring.zipkin.baseUrl= http://localhost:9411/
